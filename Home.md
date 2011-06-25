@@ -2,7 +2,7 @@ Integrates Intellij IDEA with Simple Build Tool (SBT) to build Scala projects ea
 
 The plugin works with the 0.7.x and 0.10.x series of SBT.
 
-It is recommended to use this in combination with ```sbt-idea`` ([0.7.x](https://github.com/mpeltonen/sbt-idea))
+It is recommended to use this in combination with ```sbt-idea``` ([0.7.x](https://github.com/mpeltonen/sbt-idea))
 ([0.10.x](https://github.com/mpeltonen/sbt-idea/tree/sbt-0.10)) to synchronize the IDEA module structure with
 the SBT build.
 
