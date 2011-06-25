@@ -1,6 +1,4 @@
-idea-sbt-plugin -- Integrates Intellij IDEA with Simple Build Tool (SBT) to build Scala projects easily and quickly.
-====================================
-
+Integrates Intellij IDEA with Simple Build Tool (SBT) to build Scala projects easily and quickly.
 
 ## Basic Settings
 
