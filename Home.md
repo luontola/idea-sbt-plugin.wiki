@@ -41,7 +41,7 @@ Notice that ```.idea/compiler.xml``` contains ```$SBT_HOME```, rather than the h
 You can replace the built in Make from IntelliJ with SBT by adding a "Before Launch" action to Run Configurations.
 It is useful to do this for the Default Run Configuration.
 
-For example, here we set the default Specs2 Run Configuration to build with SBT:
+For example, here we set the default Specs2 Run Configuration to build with SBT. (The SBT 0.10 command ```products`` runs ```compile``` and ```copy-resources```.
 
 [[images/set-default-specs2-before-launch-dropdown.png]]
 
@@ -53,7 +53,7 @@ The SBT Console will pop up showing hyperlinked errors if the compile fails duri
 
 ## Run in Current Module
 
-If this option is selected, the build is run in the active module for the Run Configuration.
+If this option is selected, the build is run in the active module for the Run Configuration. This can avoid needless recompilation modules unrelated to the class that you are running.
 
 [[images/run-in-current-module.png]]
 
