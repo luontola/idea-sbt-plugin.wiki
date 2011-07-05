@@ -30,6 +30,8 @@ If you check the .idea folder into source control, it is recommended to use a Pa
 
 Configure this under ```Settings -> Path Variable```
 
+Note: On Windows this doesn't work, see: https://github.com/orfjackal/idea-sbt-plugin/issues/44
+
 [[images/sbt-home-path-variable.png]]
 
 Notice that ```.idea/compiler.xml``` contains ```$SBT_HOME```, rather than the hard coded path.
