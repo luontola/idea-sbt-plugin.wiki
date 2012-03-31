@@ -8,7 +8,7 @@ the SBT build.
 
 ## Basic Settings
 
-Configure the location of the SBT Launcher and the VM Parameters under ```Settings -> SBT```
+Configure the location of the SBT Launcher and the VM Parameters under ```Settings -> SBT```. (This is only visible after you load a project.)
 
 [[images/sbt-settings.png]]
 
