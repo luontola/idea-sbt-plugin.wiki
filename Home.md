@@ -1,13 +1,13 @@
 Integrates Intellij IDEA with Simple Build Tool (SBT) to build Scala projects easily and quickly.
 
-The plugin works with the 0.7, 0.10, 0.11 and 0.12 series of SBT.
+The plugin works with the 0.7 - 0.13 series of SBT.
 
 It is recommended to use this in combination with [```sbt-idea```](https://github.com/mpeltonen/sbt-idea) to synchronize the IDEA module structure with
 the SBT build.
 
 ## Basic Settings
 
-Configure VM Parameters under ```Settings -> SBT```. (This is only visible after you load a project.) Starting with version 1.4.0 of the plugin, you are not required to specify the path of `sbt-launch.jar`, as the plugin ships with the 0.12.0 launcher, which is backwards compatible with all previous SBT versions. For repeatable builds, it is strongly recommended to explicitly specify the desired version of SBT in each of your SBT projects by adding `sbt.version=0.12.0` to `./project/build.properties`.
+Configure VM Parameters under ```Settings -> SBT```. (This is only visible after you load a project.) Starting with version 1.4.0 of the plugin, you are not required to specify the path of `sbt-launch.jar`, as the plugin ships with the 0.13.0 launcher, which is backwards compatible with all previous SBT versions. For repeatable builds, it is strongly recommended to explicitly specify the desired version of SBT in each of your SBT projects by adding `sbt.version=0.13.0` to `./project/build.properties`.
 
 [[images/sbt-settings.png]]
 
@@ -24,7 +24,7 @@ You can use SBT interactively, including running watched command like ```~compil
 You can replace the built in Make from IntelliJ with SBT by adding a "Before Launch" action to Run Configurations.
 It is useful to do this for the Default Run Configuration for `Application`, `ScalaTest`, and `Specs2`.
 
-For example, here we set the default Specs2 Run Configuration to build with SBT. (The SBT 0.10 command ```products``` runs ```compile``` and ```copy-resources```.
+For example, here we set the default Specs2 Run Configuration to build with SBT. (The SBT command ```products``` runs ```compile``` and ```copy-resources``` which is typically what you want to use a a pre-run step.
 
 [[images/set-default-specs2-before-launch-dropdown.png]]
 
